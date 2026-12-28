@@ -1,6 +1,6 @@
 COMMENT =	interactive viewer for Graphviz dot graphs
 
-MODPY_DISTV =	1.6
+MODPY_DISTV =	1.7
 DISTNAME =	xdot-${MODPY_DISTV}
 
 CATEGORIES =	graphics
